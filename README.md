@@ -3,24 +3,22 @@
 </p>
 
 # Hi there, I'm MD. Kamrul Hasan 👋
-### Junior Front-End Developer | React & Next.js Specialist
+
+Junior Front-End Developer | React & Next.js Specialist
 
 
----
+💫 About Me
 
-## 💫 About Me
-আমি একজন প্যাশনেট **Front-End Developer**, যিনি মডার্ন, রেসপন্সিভ এবং ইউজার-ফ্রেন্ডলি ওয়েব ইন্টারফেস তৈরি করতে পছন্দ করেন। আমি প্রতিনিয়ত নতুন টেকনোলজি শিখছি এবং সেগুলোকে বাস্তব প্রজেক্টে রূপান্তর করছি। আমার মূল ফোকাস থাকে ক্লিন কোড এবং পিক্সেল-পারফেক্ট ডিজাইনের ওপর।
+I am a passionate Front-End Developer who enjoys building modern, responsive, and user-friendly web interfaces. I am continuously learning new technologies and turning them into real-world projects. My main focus is on writing clean code and creating pixel-perfect designs.
 
-- 🔭 বর্তমানে আমি একটি **Tourism Website** প্রজেক্টের কাজ করছি।
-- 🌱 আমি আমার **Next.js** এবং **Server-side Rendering** স্কিল আরও উন্নত করছি।
-- 👯 আমি ওপেন সোর্স প্রজেক্ট এবং নতুন চ্যালেঞ্জিং কাজের জন্য আগ্রহী।
-- 💬 আপনি আমাকে **JavaScript, React, বা Tailwind CSS** নিয়ে যেকোনো প্রশ্ন করতে পারেন।
-- 📫 আমার সাথে সরাসরি যোগাযোগ করতে পারেন: kamrulhasansujon2515@gmail.com
+🔭 Currently, I am working on a Tourism Website project.
+🌱 I am improving my skills in Next.js and Server-side Rendering.
+👯 I am open to collaborating on open-source projects and exciting new challenges.
+💬 Feel free to ask me anything about JavaScript, React, or Tailwind CSS.
+📫 You can reach me directly at: kamrulhasansujon2515@gmail.com
+🛠 Skills & Technologies
 
----
-
-## 🛠 Skills & Technologies
-এখানে আমার ব্যবহৃত প্রধান টেকনোলজিগুলো দেওয়া হলো:
+Here are the main technologies I work with:
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -47,11 +45,11 @@
   <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.snapchat.com/add/your-username" target="_blank">
-    <img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" />
+  <a href="mailto:your-email@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.tiktok.com/@your-username" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  <a href="https://www.facebook.com/your-facebook-profile" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
 </p>
 
